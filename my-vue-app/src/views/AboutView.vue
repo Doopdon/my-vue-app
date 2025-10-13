@@ -95,6 +95,6 @@
 }
 
 strong {
-  color: #7ffb77;
+  color: #3676eb;
 }
 </style>
