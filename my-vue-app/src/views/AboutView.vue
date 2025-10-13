@@ -77,7 +77,7 @@
   width: 100%;
   max-width: 700px;
   border-radius: 10px;
-  box-shadow: 0 2px 10px rgba(209, 189, 189, 0.1);
+  box-shadow: 0 2px 10px rgba(190, 209, 189, 0.1);
 }
 
 /* Content below image */
@@ -95,6 +95,6 @@
 }
 
 strong {
-  color: #8d969f;
+  color: #7ffb77;
 }
 </style>

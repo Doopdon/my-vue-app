@@ -1,15 +1,14 @@
 <template>
   <div class="about">
-    <h1>This is an comp demo page</h1>
+    <h1>This is a Component Demo Page</h1>
+    <DemoComponent />
   </div>
 </template>
 
-<style>
-@media (min-width: 1024px) {
-  .about {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-  }
-}
+<script setup lang="ts">
+import DemoComponent from '@/components/CompDemoView.vue'
+</script>
+
+<style scoped>
+.about { padding: 2rem; font-family: system-ui, sans-serif; }
 </style>
